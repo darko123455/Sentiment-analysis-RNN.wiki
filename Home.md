@@ -1,0 +1,2 @@
+# Sentiment-analysis-RNN
+Project for Machine Learning course at University of Belgrade Faculty of Mathematics. Model is trained to accept sentence up to the length of 66 words and produce output in the form of emotion which model deems most expressed in the message.
